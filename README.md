@@ -4,7 +4,7 @@
 ,, 𝘀𝗽451 -> 4𝘄5 [𝘀𝗽/𝘀𝗼]
 
 
-▷𝗙𝗲𝗲𝗹 𝗳𝗿𝗲𝗲 𝘁𝗼 𝗖^𝗛 ᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱ ʏᴀʏ ʏᴀʏ ʏᴀʏ!!!
+▷𝗙𝗲𝗲𝗹 𝗳𝗿𝗲𝗲 𝘁𝗼 𝗖+𝗛 ᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱ ʏᴀʏ ʏᴀʏ ʏᴀʏ!!!
 
 ▷ ɪʟʏ⁂ __ [♡゙ຼ ᥒᥲ𝗍ᥱ](https://github.com/ConquerDuo-Enthuasist)<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/6179d4f6-7422-4807-91cb-745b99d7b81e" />
 
