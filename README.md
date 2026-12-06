@@ -7,7 +7,7 @@
 
 ▷𝗙𝗲𝗲𝗹 𝗳𝗿𝗲𝗲 𝘁𝗼 𝗖+𝗛 ᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱ ʏᴀʏ ʏᴀʏ ʏᴀʏ!!!
 
-▷ ɪʟʏ⁂ __ [♡゙ຼ ᥒᥲ𝗍ᥱ](https://github.com/ConquerDuo-Enthuasist)<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/6179d4f6-7422-4807-91cb-745b99d7b81e" />
+▷ ⁂ __ [Nate](https://github.com/nateyaoi)<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/6179d4f6-7422-4807-91cb-745b99d7b81e" />
 
 
 ▷𝗧𝗵𝗶𝘀 𝗶𝘀 𝗮 𝗺𝘂𝗰𝗵 𝘀𝗶𝗺𝗽𝗹𝗲𝗿 𝘃𝗲𝗿 𝗼𝗳 𝗮𝗯𝘁 𝗺𝗲. 𝗟𝗢𝗟
@@ -31,4 +31,3 @@
 
 
 <img width="850" height="100" alt="image" src="https://github.com/user-attachments/assets/c9020e85-4444-4672-b6f5-98babad2fbe7" />
-
