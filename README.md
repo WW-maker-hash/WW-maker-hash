@@ -7,7 +7,7 @@
 
 ▷𝗙𝗲𝗲𝗹 𝗳𝗿𝗲𝗲 𝘁𝗼 𝗖+𝗛 ᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱᴘʟꜱ ʏᴀʏ ʏᴀʏ ʏᴀʏ!!!
 
-▷ ⁂ __ [Nate](https://github.com/nateyaoi)<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/6179d4f6-7422-4807-91cb-745b99d7b81e" />
+▷ ⁂ __ [𓏼ɳმƚҽ 🔥 Ⴆυɾɳσυƚ2ϝσɾҽʋҽɾ](https://github.com/Burnout2Forever)<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/6179d4f6-7422-4807-91cb-745b99d7b81e" />
 
 
 ▷𝗧𝗵𝗶𝘀 𝗶𝘀 𝗮 𝗺𝘂𝗰𝗵 𝘀𝗶𝗺𝗽𝗹𝗲𝗿 𝘃𝗲𝗿 𝗼𝗳 𝗮𝗯𝘁 𝗺𝗲. 𝗟𝗢𝗟
